@@ -1,4 +1,6 @@
-This tutorial shows how to create your first Spark project in Java. Please make sure that you have the development setup ready as explained in an earlier tutorial, that is, you have JDK 8, Maven, and IntelliJ installed and configured. First, create a new Maven project as we did earlier.
+This tutorial shows how to create your first Spark project in Java. Please make sure that you have the development setup ready as explained in an earlier tutorial, that is, you have JDK 8, Maven, and IntelliJ installed and configured. Check this [video walk-through](https://youtu.be/yEi-yZbYuHc) for your convenience.
+
+First, create a new Maven project as we did earlier.
 ```shell
 mvn -B archetype:generate -DgroupId=edu.ucr.cs.cs226.ucrnetid -DartifactId=spark-demo -DarchetypeArtifactId=maven-archetype-quickstart
 ```
