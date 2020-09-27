@@ -10,7 +10,7 @@ The next step is to add a new dependency for Spark. Search for "Maven Spark" and
     <artifactId>spark-core_2.12</artifactId>
     <version>3.0.1</version>
 </dependency>
-```xml
+```
 Also, set the project Java code level to 1.8 to enable lambda expressions which we will use in this example.
 ```xml
 <properties>
