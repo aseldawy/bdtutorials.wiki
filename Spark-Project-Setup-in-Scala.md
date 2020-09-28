@@ -1,4 +1,4 @@
-This tutorial explains how to set up a project in Scala to work with Spark. Make sure that you have Oracle JDK 8, Maven, IntelliJ installed and configured as explained in a [previous tutorial](Development-Setup.md). Also, make sure that the Scala plugin is installed in IntelliJ.
+This tutorial explains how to set up a project in Scala to work with Spark. Make sure that you have Oracle JDK 8, Maven, IntelliJ installed and configured as explained in a [previous tutorial](Development-Setup.md). Also, make sure that the Scala plugin is installed in IntelliJ. A [walkthrough video](https://youtu.be/LDTCY3vuRvs) for this tutorial is available.
 
 We will start by creating a new Maven project using command line. This time, we will use a different template that includes Scala.
 ```shell
