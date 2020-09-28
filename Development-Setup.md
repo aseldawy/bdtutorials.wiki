@@ -1,5 +1,5 @@
 This tutorial explains how to set up the development environment for big data. This involves installing Oracle JDK 8, Apache Maven, and IntelliJ.
-Check a video walkthrough for [Windows](https://youtu.be/Oy7c6pgQtdo) and [Mac](https://youtu.be/yEi-yZbYuHc).
+Check a video walkthrough for [Windows](https://youtu.be/Oiv023FliLo) and [Mac](https://youtu.be/8CFUDR60E3Y).
 
 ## Oracle JDK 8
 The first step is to install Oracle JDK 8. While there are newer version of JDK, we will use Oracle JDK 8 since it best supports most big data systems such as Hadoop and Spark. First, go to [Oracle JDK download page](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) and scroll down to the right operating system and click download. You will need to create a free Oracle account if you don't have one and log in to access the download. Once the download completes, you can follow the installation wizard and accept all the default options.
