@@ -1,4 +1,4 @@
-This tutorial describes how to run your Spark applications from command-line. This is the primary method of running a Spark application in production and on a real distributed cluster. As a prerequisite, you need to have a project, either in Java or Scala, that you can run from IntelliJ.
+This tutorial describes how to run your Spark applications from command-line. This is the primary method of running a Spark application in production and on a real distributed cluster. As a prerequisite, you need to have a project, either in Java or Scala, that you can run from IntelliJ. This is further explained in two previous tutorials for [Java](Spark-Project-Setup-in-Java) and [Scala](Spark-Project-Setup-in-Scala).
 
 The first step is to package your project in a JAR file. To do that, edit your `pom.xml` file and add the following section.
 ```xml
