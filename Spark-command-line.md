@@ -25,7 +25,15 @@ Now, open a new terminal window at your project directory. If you use IntelliJ, 
 
 In the terminal window, run your program using the following command.
 ```shell
-spark-submit --class ..... target/...jar
+spark-submit --class ..... target/...jar nasa.tsv
+```
+The class option allows you to choose the main class that you want to run. If your application contains only one main class, you can set it to run by default so that you do not have to type the class name every time you run your application. To do that, edit your `pom.xml` file and add the following section.
+```xml
 ```
 
+Next, create a new JAR file by running the command `mvn clean package`. Now, you can run your program using the following command.
+```shell
+spark-submit target/...jar nasa.tsv
+```
 
+Note: For Windows users, you might get the following error message when you run `spark-submit`. To resolve this problem, download the binary `winutils.exe`. Then, place this file under `Applications/hadoop/bin/`. After that, add a new environment variable `HADOOP_HOME` that points to `Applications/hadoop`. Now, start a new terminal window to apply the changes and it should work correctly.
