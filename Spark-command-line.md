@@ -44,8 +44,8 @@ curl http://mirrors.ibiblio.org/apache/spark/spark-3.0.1/spark-3.0.1-bin-hadoop3
 ```
 To properly configure Spark, we will set two environment variables, `SPARK_HOME` and `PATH`. Set `SPARK_HOME` to the extracted Spark directory and extend the `PATH` environment variable to include `$SPARK_HOME/bin`.
 ```
-echo 'export $SPARK_HOME=$HOME/Applications/spark-3.0.1-bin-hadoop3.2' >> ~/.profile
-echo 'export $PATH=$PATH:$SPARK_HOME/bin' >> ~/.profile
+echo 'export SPARK_HOME=$HOME/Applications/spark-3.0.1-bin-hadoop3.2' >> ~/.profile
+echo 'export PATH=$PATH:$SPARK_HOME/bin' >> ~/.profile
 ```
 To make sure that Spark is correctly configured, open a new terminal window and type `spark-submit --version`. It should print out the version of the installed Spark. The output should look similar to the following.
 ```
@@ -53,13 +53,13 @@ Welcome to
       ____              __
      / __/__  ___ _____/ /__
     _\ \/ _ \/ _ `/ __/  '_/
-   /___/ .__/\_,_/_/ /_/\_\   version 3.0.0
+   /___/ .__/\_,_/_/ /_/\_\   version 3.0.1
       /_/
                         
 Using Scala version 2.12.10, Java HotSpot(TM) 64-Bit Server VM, 1.8.0_251
 Branch HEAD
-Compiled by user ubuntu on 2020-06-06T13:05:28Z
-Revision 3fdfce3120f307147244e5eaf46d61419a723d50
+Compiled by user ubuntu on 2020-08-28T08:58:35Z
+Revision 2b147c4cd50da32fe2b4167f97c8142102a0510d
 Url https://gitbox.apache.org/repos/asf/spark.git
 Type --help for more information.
 ```
