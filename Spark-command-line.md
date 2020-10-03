@@ -95,5 +95,6 @@ spark-submit target/spark-scala-1.0-SNAPSHOT.jar nasa.tsv
 
 Note: For Windows users, you might get the following error message when you run `spark-submit`.
 ```
+java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
 ```
 To resolve this problem, download the binary `winutils.exe` from [this page](https://github.com/steveloughran/winutils). Then, place this file under `Applications/hadoop/bin/`. After that, add a new environment variable `HADOOP_HOME` that points to `Applications/hadoop`. Now, start a new terminal window to apply the changes and it should work correctly. If you run from IntelliJ, you might need to restart IntelliJ to reflect the new environment variable.
