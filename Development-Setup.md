@@ -21,6 +21,12 @@ After editing the environment variables, you will need to open a new terminal fo
 ## Apache Maven
 The next step is to install Apache Maven which is a widely used project management tool for Java. Go to [https://maven.apache.org] and choose download. Choose the binary package of the latest version. Once the download is complete, you just need to extract it to any folder. I like to create an `Applications` folder under my home directory to put all the application binaries. Like we did with JDK, we will add the bin directory of Maven to the `PATH` environment variable to make it accessible from command line.
 
+To add Maven to your executable path, you will need to add the following command in your `~/.profile` (Ubuntu) or `~/.zprofile` (MacOS)
+```shell
+export PATH=$PATH:$HOME/Applications/apache-maven-3.6.3/bin
+```
+On Windows, you will need to use the graphical interface as explained earlier.
+
 With JDK and Maven installed, you can now create your first project from command line. For that, I like to create a `Workspace` directory under my home directory to place all projects. Open a command window in you workspace directory and run this Maven command.
 ```shell
 mvn archetype:generate -DgroupId=edu.ucr.cs.cs226.ucrnetid -DartifactId=testproject -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
