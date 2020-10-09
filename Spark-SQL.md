@@ -97,7 +97,7 @@ For example, let's say that we want to count all the records in a time range by 
 ```scala
 val startTime: Int = 807274014
 val endTime: Int = 807283738
-val matchedLines = input.filter(s"time BETWEEN $startTime AND $endTime")
+val matchedLines = input.filter(s"time BETWEEN ${startTime} AND ${endTime}")
 val grouped = matchedLines.groupBy($"response")
 val countByCode = grouped.count()
 countByCode.show()
@@ -108,7 +108,7 @@ Alternatively, you can combine all this logic in one SQL query using this code.
 input.createTempView("nasalog")
 val groupedCount = spark.sql(s"""SELECT response, count(*)
     FROM nasalog
-    WHERE time BETWEEN $startTime AND $endTime
+    WHERE time BETWEEN ${startTime} AND ${endTime}
     GROUP BY response""")
 groupedCount.show
 ```
