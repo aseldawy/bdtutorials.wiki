@@ -39,7 +39,7 @@ import spark.implicits._
 
 input.show()
 ```
-You can download the [`nasa.tsv`](nasa_header.tsv) sample file. Notice that this file contains a header line that allows SparkSQL to access attributes by name.
+You can download the [`nasa_header.tsv`](nasa_header.tsv) sample file. Notice that this file contains a header line that allows SparkSQL to access attributes by name.
 
 The output will look similar to the following.
 ```
