@@ -31,7 +31,7 @@ val spark = SparkSession
 ```
 
 Then, load a semi-structured file using the load command.
-```
+```scala
 val input = spark.read.format("csv")
   .option("sep", "\t")
   .option("inferSchema", "true")
