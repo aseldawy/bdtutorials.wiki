@@ -106,19 +106,22 @@ countByCode.show()
 Alternatively, you can combine all this logic in one SQL query using this code.
 ```scala
 input.createTempView("nasalog")
-val groupedCount = spark.sql(s"SELECT response, count(*) FROM nasalog WHERE time BETWEEN $startTime AND $endTime")
+val groupedCount = spark.sql(s"""SELECT response, count(*)
+    FROM nasalog
+    WHERE time BETWEEN $startTime AND $endTime
+    GROUP BY response""")
 groupedCount.show
 ```
 
-The result will look something like the following.
+In both cases, the result will look something like the following.
 ```
 +--------+-----+
 |response|count|
 +--------+-----+
-|     404|  221|
-|     200|27972|
-|     304| 2421|
-|     302|  355|
+|     404|   40|
+|     200| 5818|
+|     304|  467|
+|     302|   64|
 +--------+-----+
 ```
 
