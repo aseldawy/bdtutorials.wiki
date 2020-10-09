@@ -19,6 +19,9 @@ First, add SparkSQL dependency to your project. Just search for "SparkSQL maven"
 
 In your application program, the first step is to initialize the SparkSession which gives you access to SparkSQL functions.
 ```scala
+import org.apache.spark.SparkConf
+import org.apache.spark.sql.SparkSession
+
 val conf = new SparkConf().setMaster("local")
 val spark = SparkSession
       .builder()
