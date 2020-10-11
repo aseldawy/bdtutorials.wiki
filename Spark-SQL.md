@@ -25,7 +25,7 @@ import org.apache.spark.sql.SparkSession
 val conf = new SparkConf().setMaster("local")
 val spark = SparkSession
       .builder()
-      .appName("CS167 Lab9")
+      .appName("BigData SparkSQL Demo")
       .config(conf)
       .getOrCreate()
 ```
