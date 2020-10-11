@@ -1,5 +1,6 @@
-# Spark SQL
 [SparkSQL](https://spark.apache.org/docs/latest/sql-programming-guide.html) is an extension to Spark RDD to support structured and semi-structured data. This tutorial explains how to set up a project to use SparkSQL and run simple SQL queries on it.
+
+A [walkthrough video](https://youtu.be/-RPGQb6wSI8) is available to follow this tutorial.
 
 ## Prerequisites
 
