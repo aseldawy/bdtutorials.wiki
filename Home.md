@@ -9,7 +9,7 @@ This page contains some simple tutorials to get started with developing for big 
 3. If you will use Scala, [create your first project for Spark in Scala](Spark-Project-Setup-in-Scala).
 4. [Run your Spark project from command line](Spark-command-line).
 5. (Coming soon) [Understand the HDFS file system](Understand-HDFS).
-6. (Coming soon) [Work with SparkSQL](Spark-SQL).
+6. [Work with SparkSQL](Spark-SQL).
 7. (Coming soon) [Run machine learning algorithms on Spark](Spark-MLlib).
 6. (Coming soon) [Process big spatial data in Scala using Beast](Spatial-Data-using-Beast).
 7. (Coming soon) [Setup AsterixDB](Setup-AsterixDB).
